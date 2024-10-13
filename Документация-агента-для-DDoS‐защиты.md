@@ -1,37 +1,19 @@
-## Оглавление
 
-    [Введение](https://github.com/it59com/ddos-protection/wiki/_new#%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
-    [Установка и компиляция](https://github.com/it59com/ddos-protection/wiki/_new#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F)
-    [Настройка](https://github.com/it59com/ddos-protection/wiki/_new#%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0)
-        3.1 [Конфигурационный файл](https://github.com/it59com/ddos-protection/wiki/_new#%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB)
-        3.2 [Параметры конфигурации](https://github.com/it59com/ddos-protection/wiki/_new#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
-    [Запуск](https://github.com/it59com/ddos-protection/wiki/_new#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA)
-        4.1 [Запуск как приложение](https://github.com/it59com/ddos-protection/wiki/_new#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BA%D0%B0%D0%BA-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5)
-        4.2 [Запуск как системная служба](https://github.com/it59com/ddos-protection/wiki/_new#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BA%D0%B0%D0%BA-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B0%D1%8F-%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0)
-    [Работа агента](https://github.com/it59com/ddos-protection/wiki/_new#%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0)
-        5.1 [Отслеживание сетевых пакетов](https://github.com/it59com/ddos-protection/wiki/_new#%D0%BE%D1%82%D1%81%D0%BB%D0%B5%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D1%85-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BE%D0%B2)
-        5.2 [Управление лимитами соединений](https://github.com/it59com/ddos-protection/wiki/_new#%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D0%B0%D0%BC%D0%B8-%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9)
-        5.3 [Связь с сервером WebSocket](https://github.com/it59com/ddos-protection/wiki/_new#%D1%81%D0%B2%D1%8F%D0%B7%D1%8C-%D1%81-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%BC-websocket)
-    [Мониторинг и логирование](https://github.com/it59com/ddos-protection/wiki/_new#%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3-%D0%B8-%D0%BB%D0%BE%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
-    [Техническая поддержка и устранение неполадок](https://github.com/it59com/ddos-protection/wiki/_new#%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA)
-    [Часто задаваемые вопросы](https://github.com/it59com/ddos-protection/wiki/_new#%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
-
-1. Введение
+## 1. Введение
 
 Агент DDoS-защиты предназначен для мониторинга сетевых пакетов и предотвращения атак типа DDoS на сервер. Агент анализирует трафик, обнаруживает подозрительные IP-адреса, превышающие установленные лимиты запросов, и инициирует блокировку этих адресов с целью минимизации рисков для серверов компании.
-2. Установка и компиляция
-Требования
+## 2. Установка и компиляция
+### Требования
 
-    Операционная система: Linux или Windows
-    Golang версии 1.16 или выше
-    Доступ к сети и возможность установки на сервер
+    - Операционная система: Linux или Windows
+    - Golang версии 1.16 или выше
+    - Доступ к сети и возможность установки на сервер
 
-Компиляция
+### Компиляция
 
-    Склонируйте репозиторий агента:
+    - Склонируйте репозиторий агента:
 
     bash
-
 git clone https://github.com/yourrepository/ddos-protection-agent.git
 cd ddos-protection-agent
 
